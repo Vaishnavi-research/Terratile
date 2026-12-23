@@ -720,11 +720,15 @@ body {
 }
 
 .solution-hero .page-hero-image {
-  aspect-ratio: 9 / 16;
-  flex: 1 1 0;
-  width: auto;
+  aspect-ratio: 16 / 9;
+  flex: none;
+  width: 100%;
   min-width: 0;
   min-height: 0;
+}
+
+.solution-hero-media {
+  display: block;
 }
 
 .solution-hero .page-hero-image img {
@@ -903,6 +907,20 @@ body {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1rem;
+}
+
+.page-card-grid-three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.terratile-video {
+  display: block;
+  width: 100%;
+  max-height: 620px;
+  margin: 0 0 1rem;
+  border-radius: 12px;
+  background: #817a71;
+  object-fit: contain;
 }
 
 .page-card-grid-four {
@@ -1288,8 +1306,8 @@ body {
   }
 
   .solution-hero .page-hero-image {
-    flex: 0 1 150px;
-    width: min(46%, 150px);
+    flex: none;
+    width: 100%;
   }
 
   .page-hero-image img {
