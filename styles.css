@@ -94,3 +94,5 @@ footer{background:var(--green);color:var(--cream);padding:2.5rem 5vw;font-size:.
 .card .how{margin-top:.8rem;padding-top:.8rem;border-top:1px solid #1c2a2022}
 .solo{max-width:640px;margin:1rem auto 0}.solo img{display:block;width:100%}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:760px;margin:1.5rem auto 0}.pair figure,.pair .clip{margin:0;max-width:none}.pair video,.pair img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
+.when-bare,.jobs.bare{display:none}.scene[data-mode=bare] .when-bare{display:inline}.scene[data-mode=bare] .when-tiles,.scene[data-mode=bare]+.jobs:not(.bare){display:none}.scene[data-mode=bare]~.jobs.bare{display:grid}
+.h-bare{display:none}section:has(.scene[data-mode=bare]) .h-bare{display:inline}section:has(.scene[data-mode=bare]) .h-tiles{display:none}

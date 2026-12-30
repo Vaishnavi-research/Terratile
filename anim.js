@@ -65,7 +65,11 @@ function jobs(c,t,el){
     c.strokeStyle=`rgba(230,242,255,${1-p})`;c.lineWidth=1.5;c.beginPath();c.arc(x,y,3+p*13,0,TAU);c.stroke();
     if(!hit)for(let m=0;m<4;m++)dot(c,x+Math.cos(m*1.7+i)*p*24,y+Math.sin(m*1.7+i)*p*16-Math.sin(p*Math.PI)*12,2,`rgba(70,40,20,${1-p})`)}
   if(tiled){const k=Math.floor(t/3)%3;pill(c,['1. Covers','2. Slows','3. Catches'][k],W/2,40)}else pill(c,'Without tiles: water rushes and digs channels',W/2,40);
-  text(c,'↓ downhill',W-20,H-22,18,'#fff','right');
+  if(tiled){const l1='Tiles needed = slope area (m²) × 30',l2='30 tiles × 0.01 m² = 30% of each 1 m² covered';
+    c.save();const s1=26*Z,s2=18*Z;c.font=`700 ${s1}px "DM Sans",sans-serif`;const w=Math.min(W-16,c.measureText(l1).width+44),h=s1+s2+34;
+    c.fillStyle='rgba(16,44,31,.94)';c.beginPath();c.roundRect((W-w)/2,H-h-10,w,h,14);c.fill();c.textAlign='center';c.textBaseline='alphabetic';
+    c.fillStyle='#f0c15a';c.fillText(l1,W/2,H-h-10+s1+10,w-24);c.fillStyle='#fff';c.font=`500 ${s2}px "DM Sans",sans-serif`;c.fillText(l2,W/2,H-22,w-24);c.restore()}
+  text(c,'↓ downhill',W-20,tiled?40:H-22,18,'#fff','right');
 }
 
 /* ---------- 3. How erosion happens ---------- */
