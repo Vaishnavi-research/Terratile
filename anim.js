@@ -43,7 +43,7 @@ function slope(c,t){
   const mud=ease((t-6)/4)*(1-ease((t-11)/2));c.fillStyle=`rgba(150,100,55,${mud})`;c.fillRect(0,470,W,8+mud*16);
   const tx=-160+t*190;if(t<6.5){c.fillStyle='#d9a441';c.fillRect(tx,455,85,38);c.fillStyle='#e9edf0';c.fillRect(tx+88,465,34,28);[14,62,104].forEach(d=>{dot(c,tx+d,496,12,'#16181a');dot(c,tx+d,496,4,'#aaa')})}
   if(storm>0)rain(c,t,Math.round(260*storm),.55*storm);
-  const cap=t<4?'This slope was built just weeks ago.':t<10?'Heavy rain washes the soil away.':t<12.8?'Then Soil Tiles are laid in patches.':'Protection from day one.';
+  const cap=t<4?'This slope was built just weeks ago.':t<10?'Heavy rain washes the soil away.':t<12.8?'Then Soil Tiles are laid in patches.':'Protecting your soil from day one.';
   pill(c,cap,W/2,44);
 }
 
@@ -141,6 +141,7 @@ document.querySelectorAll('[data-scene]').forEach(el=>{
 });
 
 /* ---------- scroll reveals, counters, bars ---------- */
+if(still)document.querySelectorAll('video[autoplay]').forEach(v=>{v.autoplay=false;v.pause();v.controls=true});
 if(still||!('IntersectionObserver'in window))return;
 root.classList.add('anim');
 const items=document.querySelectorAll('.band h2,.band .kicker,.band .lede,.card,.mv,.value,.stats>div,.split>figure,.split>div,.ing li,.jobs li,.chart,.fund li,.timeline,.person,.pull,tbody tr,.next-up,.solo');

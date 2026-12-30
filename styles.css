@@ -90,3 +90,7 @@ footer{background:var(--green);color:var(--cream);padding:2.5rem 5vw;font-size:.
 .solo.wide{max-width:820px}.hero .scene{min-width:0}
 .go{text-decoration:none;display:block}.go h3{color:var(--soil)}.ing span{text-align:right}.ing i{flex:none}.kicker:empty{display:none}.scroll+.src{margin-top:0}.cards-gap{margin-top:2rem}.grid+h2,.grid+.kicker{margin-top:3rem}.grid~h2{margin-top:3rem}
 @media(min-width:901px){.split.big{grid-template-columns:1.6fr 1fr}}
+.clip{margin:0 0 1rem}.clip video{aspect-ratio:4/5;object-fit:cover}.card .clip figcaption{font-size:.8rem}@media(max-width:900px){.clip{max-width:420px}}
+.card .how{margin-top:.8rem;padding-top:.8rem;border-top:1px solid #1c2a2022}
+.solo{max-width:640px;margin:1rem auto 0}.solo img{display:block;width:100%}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:1rem;max-width:760px;margin:1.5rem auto 0}.pair figure,.pair .clip{margin:0;max-width:none}.pair video,.pair img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:18px}
