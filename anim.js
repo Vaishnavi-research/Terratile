@@ -1,4 +1,4 @@
-/* Soil Tile animations. Scenes are pure functions of time, drawn on canvas. */
+/* Terra Tile animations. Scenes are pure functions of time, drawn on canvas. */
 (()=>{
 const root=document.documentElement, still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const W=960,H=540,TAU=Math.PI*2;
@@ -43,7 +43,7 @@ function slope(c,t){
   const mud=ease((t-6)/4)*(1-ease((t-11)/2));c.fillStyle=`rgba(150,100,55,${mud})`;c.fillRect(0,470,W,8+mud*16);
   const tx=-160+t*190;if(t<6.5){c.fillStyle='#d9a441';c.fillRect(tx,455,85,38);c.fillStyle='#e9edf0';c.fillRect(tx+88,465,34,28);[14,62,104].forEach(d=>{dot(c,tx+d,496,12,'#16181a');dot(c,tx+d,496,4,'#aaa')})}
   if(storm>0)rain(c,t,Math.round(260*storm),.55*storm);
-  const cap=t<4?'This slope was built just weeks ago.':t<10?'Heavy rain washes the soil away.':t<12.8?'Then Soil Tiles are laid in patches.':'Protecting your soil from day one.';
+  const cap=t<4?'This slope was built just weeks ago.':t<10?'Heavy rain washes the soil away.':t<12.8?'Then Terra Tiles are laid in patches.':'Protecting your soil from day one.';
   pill(c,cap,W/2,44);
 }
 
@@ -100,7 +100,7 @@ function make(c,t){
   if(glue>0){c.globalAlpha=glue;const Y=cy-20;poly(c,[[cx-300,Y],[cx,Y+150],[cx,Y+215],[cx-300,Y+65]],'#3c5230');poly(c,[[cx+300,Y],[cx,Y+150],[cx,Y+215],[cx+300,Y+65]],'#2c3f24');
     c.globalAlpha=glue*.82;poly(c,[[cx,Y-150],[cx+300,Y],[cx,Y+150],[cx-300,Y]],'#728f55');c.globalAlpha=glue;
     for(let m=0;m<90;m++){const u=rnd(m+200)-.5,v=rnd(m+300)-.5,x=cx+(u-v)*300,y=Y+(u+v)*150;if(m%3)dot(c,x,y,3+rnd(m)*3,ING[m%4][1]);else{c.strokeStyle='#d8c58a';c.lineWidth=2;c.beginPath();c.moveTo(x-12,y);c.quadraticCurveTo(x,y-9,x+13,y+3);c.stroke()}}c.globalAlpha=1}
-  pill(c,t<5?'Five natural ingredients':t<8?'Spirulina glues them together':'One Soil Tile',W/2,42);
+  pill(c,t<5?'Five natural ingredients':t<8?'Spirulina glues them together':'One Terra Tile',W/2,42);
 }
 
 /* ---------- 5. The binder ---------- */
